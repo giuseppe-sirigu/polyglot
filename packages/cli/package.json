@@ -32,7 +32,7 @@
     "@modelcontextprotocol/sdk": "^1.32.1",
     "ajv": "^8.17.1",
     "diff": "^9.0.0",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "ignore": "^7.0.12",
     "ink": "^7.1.1",
     "jsonrepair": "^3.11.2",
